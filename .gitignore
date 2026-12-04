@@ -1,0 +1,13 @@
+/raw/
+/frames/
+/cvat_export/
+/work/
+/bai_nop/
+*.mp4
+*.mov
+*.webm
+*.mkv
+*.avi
+*.xml
+*.zip
+.env
